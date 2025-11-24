@@ -1,0 +1,5 @@
+Explicação
+Classe,class BrasilAPIConsulta:,"É o ""molde"" que define o que a consulta pode fazer."
+Objeto,api = BrasilAPIConsulta(),É a instância real da classe. api é o objeto que usamos para interagir com a API.
+Método (Função),"def consultar_cep(self, cep: str):",É uma função dentro da classe que realiza uma ação específica (consultar o CEP).
+Atributo,self.base_url,"É uma variável que pertence à classe/objeto, armazenando o valor da URL base para ser reutilizado por todos os métodos."
